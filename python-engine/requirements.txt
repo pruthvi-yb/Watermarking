@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+Pillow
+stepic
+pycryptodome
+numpy
+PyMuPDF
+opencv-python
